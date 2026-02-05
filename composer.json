@@ -1,0 +1,17 @@
+{
+    "name": "lacoq/php_mocks",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "MathysL",
+            "email": "m.lacoque@ecole-ippsi.net"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^12.5"
+    }
+}
